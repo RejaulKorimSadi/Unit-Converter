@@ -1,16 +1,14 @@
-# unit_converter
+# Unit Converter
 
-A new Flutter project.
+A small Flutter app that converts between meters and kilometers. Type a value, pick the two units and tap **Convert**.
 
-## Getting Started
+It is a practice project for `StatefulWidget`, `TextEditingController` and dropdown menus. All the code is in `lib/main.dart`.
 
-This project is a starting point for a Flutter application.
+## Run it
 
-A few resources to get you started if this is your first Flutter project:
+You need the [Flutter SDK](https://docs.flutter.dev/get-started/install).
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
